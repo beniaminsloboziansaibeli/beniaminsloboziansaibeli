@@ -8,6 +8,7 @@ Student la **Calculatoare și Rețele** (UTM, FCIM) din Chișinău. Construiesc 
 
 | Proiect | Pe scurt | Stack |
 |---|---|---|
+| ☀️ [**nobil-solar-redesign**](https://github.com/beniaminsloboziansaibeli/nobil-solar-redesign) · [live](https://nobil-solar.de) | Studiu de caz: redesign complet pentru o firmă de energie solară din Augsburg: prototip, design system, temă WordPress, QA și deploy automatizate | CSS · JS · esbuild · GSAP · WordPress · PHP |
 | 🎼 [**agent-transcriere-partituri**](https://github.com/beniaminsloboziansaibeli/agent-transcriere-partituri) | Agent AI care transcrie partituri din poze/PDF în MuseScore și MusicXML, cu verificare automată | Claude Code · Python · MusicXML |
 | 🎻 [**claude-skills-muzica**](https://github.com/beniaminsloboziansaibeli/claude-skills-muzica) | Skill-uri Claude Code: aranjamente pentru orchestră de coarde și stilizarea partiturilor PDF | Claude Skills · Python · MIDI |
 | 🔎 [**seo-playbook**](https://github.com/beniaminsloboziansaibeli/seo-playbook) | Playbook SEO bazat pe dovezi: bază de cunoștințe auditată (niveluri A–E), reguli de decizie, scripturi de analiză Search Console și rapoarte | Python · Search Console · Claude Code |
