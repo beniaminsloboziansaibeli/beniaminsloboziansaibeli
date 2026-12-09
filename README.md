@@ -12,6 +12,7 @@ Based in Chișinău, Moldova. Studying **Computer Science & Networks** at the Te
 |---|---|---|
 | ☀️ [**nobil-solar-redesign**](https://github.com/beniaminsloboziansaibeli/nobil-solar-redesign) · [live](https://nobil-solar.de) | Case study: full redesign for a solar energy company in Augsburg, Germany: prototype, design system, WordPress theme, automated QA and deploy | CSS · JS · esbuild · GSAP · WordPress · PHP |
 | 🎡 [**getcourse-n8n-wheel-of-fortune**](https://github.com/beniaminsloboziansaibeli/getcourse-n8n-wheel-of-fortune) | Case study: "spin the wheel" lead campaign for an online school: registration with ref/promo, server-side prize draw, automatic GetCourse orders and e-mails, Google Form, duplicate clean-up, Telegram alerts | GetCourse · n8n · JS · Google Apps Script |
+| ♿ [**accessibility-audit-studio**](https://github.com/beniaminsloboziansaibeli/accessibility-audit-studio) | Accessibility audit toolkit for EU online shops (EAA/BFSG, WCAG 2.1 AA): page discovery, axe-core + custom keyboard/focus/reflow checks, manual checklist, DE/EN PDF reports with before/after | TypeScript · Playwright · axe-core · SQLite · Vitest |
 | 💌 [**12-dates-template**](https://github.com/beniaminsloboziansaibeli/12-dates-template) | A romantic gift: a year of dates in wax-sealed envelopes, as a PWA with push notifications, an admin panel and iOS/Android widgets (template with a demo couple) | Next.js · TypeScript · Supabase · PWA · Kotlin |
 | 🎼 [**sheet-music-transcription-agent**](https://github.com/beniaminsloboziansaibeli/sheet-music-transcription-agent) | AI agent that transcribes sheet music from photos/PDFs into MuseScore and MusicXML, with automated checks | Claude Code · Python · MusicXML |
 | 🎻 [**claude-music-skills**](https://github.com/beniaminsloboziansaibeli/claude-music-skills) | Claude Code skills: string orchestra arrangements and styling sheet-music PDFs | Claude Skills · Python · MIDI |
@@ -24,7 +25,7 @@ Based in Chișinău, Moldova. Studying **Computer Science & Networks** at the Te
 | ☕ [**TehniciWeb**](https://github.com/beniaminsloboziansaibeli/TehniciWeb) · [live](https://beniaminsloboziansaibeli.github.io/TehniciWeb/) | Café website with a PHP reservations backend & admin panel | HTML · CSS · JS · PHP |
 | 🎓 [**utm-labs**](https://github.com/beniaminsloboziansaibeli/utm-labs) | University labs: binary trees, graphs, shortest path, maximum flow, algorithm analysis | C · p5.js |
 
-I have also worked on private client projects: SEO, web accessibility (WCAG) audits for online shops, and Outlook e-mail signatures.
+I have also worked on private client projects: SEO and Outlook e-mail signatures.
 
 ## Tools
 **Web:** HTML · CSS · JavaScript · TypeScript · React · Vite · Tailwind · three.js · WordPress
