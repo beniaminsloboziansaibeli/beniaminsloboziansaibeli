@@ -19,7 +19,7 @@ Based in Chișinău, Moldova. Studying **Computer Science & Networks** at the Te
 | ✨ [**lumina-lp**](https://github.com/beniaminsloboziansaibeli/lumina-lp) · [live](https://beniaminsloboziansaibeli.github.io/lumina-lp/) | Landing page for the same tour: winter design, hero film edited from rehearsal footage, mobile-first | HTML · CSS · JS · video |
 | 🍳 [**kitchen-3d**](https://github.com/beniaminsloboziansaibeli/kitchen-3d) · [live](https://beniaminsloboziansaibeli.github.io/kitchen-3d/bucatarie.html) | A real kitchen designed in code: interactive 3D model and automated Blender rendering | three.js · Blender Python |
 | ⏱️ [**Worktime-Bot**](https://github.com/beniaminsloboziansaibeli/Worktime-Bot) | Telegram bot for employee time tracking, with automatic Excel reports | Python · SQLAlchemy · APScheduler |
-| 📅 [**daily-planner-webapp**](https://github.com/beniaminsloboziansaibeli/daily-planner-webapp) | Daily planner as a Telegram WebApp, in 3 languages | React · TypeScript · Tailwind |
+| 📅 [**daily-planner-webapp**](https://github.com/beniaminsloboziansaibeli/daily-planner-webapp) | Daily planner as a Telegram WebApp + the bot that opens it, in 3 languages | React · TypeScript · Tailwind · Node.js |
 | ☕ [**TehniciWeb**](https://github.com/beniaminsloboziansaibeli/TehniciWeb) · [live](https://beniaminsloboziansaibeli.github.io/TehniciWeb/) | Café website with a PHP reservations backend & admin panel | HTML · CSS · JS · PHP |
 | 🎓 [**utm-labs**](https://github.com/beniaminsloboziansaibeli/utm-labs) | University labs: binary trees, graphs, shortest path, maximum flow, algorithm analysis | C · p5.js |
 
