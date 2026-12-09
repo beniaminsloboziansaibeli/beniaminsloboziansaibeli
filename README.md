@@ -1,30 +1,30 @@
-# Salut, sunt Beniamin 👋
+# Hi, I'm Beniamin 👋
 
-Student la **Calculatoare și Rețele** (UTM, FCIM) din Chișinău. Construiesc site-uri, automatizări și **agenți AI cu Claude Code**: unelte care rezolvă probleme reale, pentru mine, pentru clienți și pentru comunitatea în care cânt.
+**Computer Science & Networks** student at the Technical University of Moldova (UTM, FCIM), based in Chișinău. I build websites, automations and **AI agents with Claude Code**: tools that solve real problems for me, for clients and for the music community I play in.
 
-🇷🇴 Română · 🇷🇺 Русский · 🇬🇧 English
+🇬🇧 English · 🇷🇴 Romanian · 🇷🇺 Russian
 
-## Proiecte
+## Projects
 
-| Proiect | Pe scurt | Stack |
+| Project | In short | Stack |
 |---|---|---|
-| ☀️ [**nobil-solar-redesign**](https://github.com/beniaminsloboziansaibeli/nobil-solar-redesign) · [live](https://nobil-solar.de) | Studiu de caz: redesign complet pentru o firmă de energie solară din Augsburg: prototip, design system, temă WordPress, QA și deploy automatizate | CSS · JS · esbuild · GSAP · WordPress · PHP |
-| 💌 [**12-dates-template**](https://github.com/beniaminsloboziansaibeli/12-dates-template) | Cadou romantic: un an de întâlniri în plicuri sigilate, ca PWA cu notificări push, panou admin și widget-uri iOS/Android (șablon cu un cuplu demo) | Next.js · TypeScript · Supabase · PWA · Kotlin |
-| 🎼 [**agent-transcriere-partituri**](https://github.com/beniaminsloboziansaibeli/agent-transcriere-partituri) | Agent AI care transcrie partituri din poze/PDF în MuseScore și MusicXML, cu verificare automată | Claude Code · Python · MusicXML |
-| 🎻 [**claude-skills-muzica**](https://github.com/beniaminsloboziansaibeli/claude-skills-muzica) | Skill-uri Claude Code: aranjamente pentru orchestră de coarde și stilizarea partiturilor PDF | Claude Skills · Python · MIDI |
-| 🔎 [**seo-playbook**](https://github.com/beniaminsloboziansaibeli/seo-playbook) | Playbook SEO bazat pe dovezi: bază de cunoștințe auditată (niveluri A–E), reguli de decizie, scripturi de analiză Search Console și rapoarte | Python · Search Console · Claude Code |
-| 🎄 [**lumina-partituri**](https://github.com/beniaminsloboziansaibeli/lumina-partituri) · [live](https://beniaminsloboziansaibeli.github.io/lumina-partituri/) | Site de partituri pentru un turneu de Crăciun: cititor PDF, audio, mape generate automat, panou admin | JS · pdf.js · GitHub Actions · Cloudflare Workers |
-| 🍳 [**bucatarie-3d**](https://github.com/beniaminsloboziansaibeli/bucatarie-3d) · [live](https://beniaminsloboziansaibeli.github.io/bucatarie-3d/bucatarie.html) | Bucătărie reală proiectată în cod: model 3D interactiv și randare automată în Blender | three.js · Blender Python |
-| ⏱️ [**Worktime-Bot**](https://github.com/beniaminsloboziansaibeli/Worktime-Bot) | Bot Telegram pentru pontajul angajaților, cu rapoarte Excel automate | Python · SQLAlchemy · APScheduler |
-| 📅 [**daily-planner-webapp**](https://github.com/beniaminsloboziansaibeli/daily-planner-webapp) | Planificator zilnic ca Telegram WebApp, în 3 limbi | React · TypeScript · Tailwind |
-| ☕ [**TehniciWeb**](https://github.com/beniaminsloboziansaibeli/TehniciWeb) · [live](https://beniaminsloboziansaibeli.github.io/TehniciWeb/) | Site de prezentare pentru o cafenea | HTML · CSS · JS |
-| 🎓 [**utm-laboratoare**](https://github.com/beniaminsloboziansaibeli/utm-laboratoare) | Laboratoare UTM: arbori, grafuri, drum minim, flux maxim, analiza algoritmilor | C · p5.js |
+| ☀️ [**nobil-solar-redesign**](https://github.com/beniaminsloboziansaibeli/nobil-solar-redesign) · [live](https://nobil-solar.de) | Case study: full redesign for a solar energy company in Augsburg, Germany: prototype, design system, WordPress theme, automated QA and deploy | CSS · JS · esbuild · GSAP · WordPress · PHP |
+| 💌 [**12-dates-template**](https://github.com/beniaminsloboziansaibeli/12-dates-template) | A romantic gift: a year of dates in wax-sealed envelopes, as a PWA with push notifications, an admin panel and iOS/Android widgets (template with a demo couple) | Next.js · TypeScript · Supabase · PWA · Kotlin |
+| 🎼 [**agent-transcriere-partituri**](https://github.com/beniaminsloboziansaibeli/agent-transcriere-partituri) | AI agent that transcribes sheet music from photos/PDFs into MuseScore and MusicXML, with automated checks | Claude Code · Python · MusicXML |
+| 🎻 [**claude-skills-muzica**](https://github.com/beniaminsloboziansaibeli/claude-skills-muzica) | Claude Code skills: string orchestra arrangements and styling sheet-music PDFs | Claude Skills · Python · MIDI |
+| 🔎 [**seo-playbook**](https://github.com/beniaminsloboziansaibeli/seo-playbook) | Evidence-graded SEO playbook: audited knowledge base (A–E levels), decision rules, Search Console analysis scripts and reports | Python · Search Console · Claude Code |
+| 🎄 [**lumina-partituri**](https://github.com/beniaminsloboziansaibeli/lumina-partituri) · [live](https://beniaminsloboziansaibeli.github.io/lumina-partituri/) | Sheet-music site for a Christmas concert tour: PDF reader, audio, auto-generated part books, admin panel | JS · pdf.js · GitHub Actions · Cloudflare Workers |
+| 🍳 [**bucatarie-3d**](https://github.com/beniaminsloboziansaibeli/bucatarie-3d) · [live](https://beniaminsloboziansaibeli.github.io/bucatarie-3d/bucatarie.html) | A real kitchen designed in code: interactive 3D model and automated Blender rendering | three.js · Blender Python |
+| ⏱️ [**Worktime-Bot**](https://github.com/beniaminsloboziansaibeli/Worktime-Bot) | Telegram bot for employee time tracking, with automatic Excel reports | Python · SQLAlchemy · APScheduler |
+| 📅 [**daily-planner-webapp**](https://github.com/beniaminsloboziansaibeli/daily-planner-webapp) | Daily planner as a Telegram WebApp, in 3 languages | React · TypeScript · Tailwind |
+| ☕ [**TehniciWeb**](https://github.com/beniaminsloboziansaibeli/TehniciWeb) · [live](https://beniaminsloboziansaibeli.github.io/TehniciWeb/) | Multi-page café website | HTML · CSS · JS |
+| 🎓 [**utm-laboratoare**](https://github.com/beniaminsloboziansaibeli/utm-laboratoare) | University labs: binary trees, graphs, shortest path, maximum flow, algorithm analysis | C · p5.js |
 
-Am lucrat și la proiecte private pentru clienți: redesign de site cu temă WordPress, SEO, accesibilitate (WCAG) pentru magazine online, semnături de e-mail Outlook.
+I have also worked on private client projects: SEO, web accessibility (WCAG) audits for online shops, and Outlook e-mail signatures.
 
-## Unelte
+## Tools
 **Web:** HTML · CSS · JavaScript · TypeScript · React · Vite · Tailwind · three.js · WordPress
-**Automatizări și AI:** Claude Code · Python · API-uri · bot-uri Telegram · GitHub Actions · Make
-**Sisteme:** Linux · Windows · Git · rețele TCP/IP · Cloudflare · Netlify · GitHub Pages
+**Automation & AI:** Claude Code · Python · APIs · Telegram bots · GitHub Actions · Make
+**Systems:** Linux · Windows · Git · TCP/IP networking · Cloudflare · Netlify · GitHub Pages
 
 📫 [LinkedIn](https://www.linkedin.com/in/beniaminsloboziansaibeli)
