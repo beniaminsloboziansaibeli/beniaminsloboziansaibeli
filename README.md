@@ -1,6 +1,8 @@
 # Hi, I'm Beniamin 👋
 
-**Computer Science & Networks** student at the Technical University of Moldova (UTM, FCIM), based in Chișinău. I build websites, automations and **AI agents with Claude Code**: tools that solve real problems for me, for clients and for the music community I play in.
+I'm a **versatile builder** who turns real business problems into working software, from idea to launch. Websites and WordPress themes, 3D product visualisation, SEO, Telegram bots, workflow automation and **AI agents built with Claude Code**: I pick the right tool for each client and deliver solutions across very different fields, from solar energy and e-learning to music publishing and interior design.
+
+Based in Chișinău, Moldova. Studying **Computer Science & Networks** at the Technical University of Moldova (UTM, FCIM).
 
 🇬🇧 English · 🇷🇴 Romanian · 🇷🇺 Russian
 
