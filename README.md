@@ -20,7 +20,7 @@ Based in Chișinău, Moldova. Studying **Computer Science & Networks** at the Te
 | 🍳 [**kitchen-3d**](https://github.com/beniaminsloboziansaibeli/kitchen-3d) · [live](https://beniaminsloboziansaibeli.github.io/kitchen-3d/bucatarie.html) | A real kitchen designed in code: interactive 3D model and automated Blender rendering | three.js · Blender Python |
 | ⏱️ [**Worktime-Bot**](https://github.com/beniaminsloboziansaibeli/Worktime-Bot) | Telegram bot for employee time tracking, with automatic Excel reports | Python · SQLAlchemy · APScheduler |
 | 📅 [**daily-planner-webapp**](https://github.com/beniaminsloboziansaibeli/daily-planner-webapp) | Daily planner as a Telegram WebApp, in 3 languages | React · TypeScript · Tailwind |
-| ☕ [**TehniciWeb**](https://github.com/beniaminsloboziansaibeli/TehniciWeb) · [live](https://beniaminsloboziansaibeli.github.io/TehniciWeb/) | Multi-page café website | HTML · CSS · JS |
+| ☕ [**TehniciWeb**](https://github.com/beniaminsloboziansaibeli/TehniciWeb) · [live](https://beniaminsloboziansaibeli.github.io/TehniciWeb/) | Café website with a PHP reservations backend & admin panel | HTML · CSS · JS · PHP |
 | 🎓 [**utm-labs**](https://github.com/beniaminsloboziansaibeli/utm-labs) | University labs: binary trees, graphs, shortest path, maximum flow, algorithm analysis | C · p5.js |
 
 I have also worked on private client projects: SEO, web accessibility (WCAG) audits for online shops, and Outlook e-mail signatures.
